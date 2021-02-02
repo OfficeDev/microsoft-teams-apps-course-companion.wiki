@@ -315,8 +315,9 @@ This tab would be used for quick reference to access the resources and learning 
     - Search for the learning module name, select it, and click on Save. You will be able to search for only those modules that are associated with the selected subject and grade 
 	- On click of Save, the tab will be pinned in the channel. The structure of the tab will be similar to Discover tab but it will not contain any filter options
 
-[[/Images/ConfigureTab_4.png|Configure channel tab]]
-[[/Images/ConfigureTab_5.png|Configure channel tab]]
+[[/Images/pin_4.png|Configure channel tab]]
+
+[[/Images/pin_5.png|Configure channel tab]]
 
 ### Share a resource or a learning module using the messaging extension
 
