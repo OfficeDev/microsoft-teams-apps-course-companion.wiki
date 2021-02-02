@@ -1,41 +1,66 @@
 ## Course Companion App Template
 
+Course Companion app is designed to enable educators to drive better student outcomes through structured learning content curated from varied sources.
 
-Course Companion app on Microsoft Teams (Teams) gives you direct access to your learning content right within your Teams app. Search for specific resources based on content or topics and then click straight into the content, eliminating the need to leave Teams to get directly to learning.
+Using the Course Companion app, educators can easily create, organize and share learning content to create an interactive and collaborative learning experience for students within Microsoft Teams. 
 
-Using the Course Companion app, educators can easily create and share content in a visual format, precisely categorizing content for better outcomes as well as encourage sharing and collaboration and allows seamless integration with Microsoft Teams. 
+## Key benefits
+- Enables continuous learning for students in a structured manner.
+- Enables educators to simplify creation and categorization of learning resources for better learning outcomes.
+- Encourages sharing of learning materials and collaboration among educators and students.
 
-## Key features:
-- Aims to simplify creating, categorizing, and sharing of learning resources 
-- Create a connected online learning environment
-- Keep the student community engaged
-User personas:
-- Teachers can:
-- Create content for students to refer and learn through learning resources.
-- Upload documents or provide links to the relevant sources along with relevant images, tags for easy searching and other metadata
-- Categorize resources for the same Subject and Grade into Learning modules
-- Collaborate with students and share resources and leaning module information by using the Messaging extension
 
-Students can:
-- Discover new learning resources in the personal tab
-- Filter content based on curriculum or interest using filters available on the tab
-- Bookmark content for later viewing
+## User personas
+
+### Admins
+ - Set up the app for use.
+ - Configure settings like grades, subjects and tags which will be used by Educators to create learning resources. 
+ - Manage all the resources and learning modules created by educators.
+ 
+### Educators
+- Create learning resources to supplement course learning material.
+- Categorize the learning resources in a structured manner using metadata such as images and tags.
+- Build learning modules with multiple learning resources to structure learning for a subject/topic.
+- Share resources or learning modules with students using a messaging extension.
+
+### Students
+- Discover new resources and learning modules in a personal app.
+- Discover relevant content based on curriculum or interest using filters available on the tab.
+- Bookmark content for self-paced learning across subjects.
+- Share resources or learning modules using a messaging extension. 
 
 Simplified workflow of the app:
-- Admins of the app will configure the Grades, Subjects and tags which can be used by Teachers to categorize the learning resources
-- All the end-users of the app receive a welcome card as soon as the app is installed
-- Teachers create learning resources by uploading files, adding external web links etc. for reference and organize them into learning modules
-- Students will discover the available resources and modules in the personal tab and mark them for reading later. All the bookmarked content will be visible in  Your learning tab
-- Teachers can use the messaging extension to select a resource or module and easily share it with the entire class in a team, in group chats or personal chats
+- Admins of the app will configure the grades, subjects, and tags which can be used by educators to create learning resources.
+- Educators create learning resources by uploading files, adding external web links, etc. for reference. 
+- Educators can then organize related resources in a learning module.
+- Students will discover the available resources and learning modules in the personal app and bookmark them for their self-paced learning. 
+- Students will be able to access the bookmarked content in Your learning tab.
+- Educators can configure a channel tab by selecting a learning module for focused learning on relevant topics.   
+- Educators and students can use the messaging extension to select a resource or learning module of interest and easily share it with the audience in a team, in group or personal chats.
 
-Here are some of the workflows in action
+Here are some of the workflows in action:
 
-1. Discover Tab: Students will be able to discover new resources for learning shared by Teachers by using the app in the personal scope
+1. **Discover Tab**: Students will be able to discover new resources for learning shared by educators by using the app in the personal scope.
 [[/Images/DiscoverTab.png|Discover tab]]
 
-2. Learning Modules: A learning module constitutes a  collection of resources which belong to the same subject and grade
+2. **Learning Modules**: Students will be able to view related resources in learning modules which are structured to provide a clear path of learning of relevant topics.
 [[/Images/LearningModuleDetails.png|Learning module details]
 
-3. Channel Tab: End-Users will be able to pin a tab in a channel for the selected learning module
+3. **Channel Tab**: Educators will be able to configure a channel tab by selecting a learning module for focused learning on relevant topics.
 [[/Images/ChannelTab.png|Channel tab]]
 
+4. **Your learning**: Students will be able to access the bookmarked content in Your learning tab.
+[[/Images/Yourlearning.png|Your learning tab]]
+
+5. **Messaging extension**: Educators and students will be able to use the messaging extension to share a resource or learning module.
+[[/Images/MessagingExtension.png|Messaging extension]]
+
+ - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-course-companion/wiki/Solution-overview)
+
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-course-companion/wiki/Data-stores)
+
+- Deploying the app
+
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-course-companion/wiki/Deployment-guide)
+
+     - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-course-companion/wiki/Troubleshooting)
