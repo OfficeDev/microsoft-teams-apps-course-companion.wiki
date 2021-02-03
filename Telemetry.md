@@ -1,4 +1,3 @@
-# Telemetry
 
 Course companion app logs telemetry to [Azure Application Insights](https://azure.microsoft.com/en-us/services/monitor/). You can go to Application Insights blade of an Azure App Service to view basic telemetry about services, such as requests, failures, dependency errors, custom events, traces etc.
 
