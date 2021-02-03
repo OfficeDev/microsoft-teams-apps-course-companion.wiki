@@ -4,7 +4,7 @@
 
 - Please verify that the account you are using in Microsoft Teams is of the same tenant.
 
-- Check whether tenant ID mentioned in the application settings section of the configuration menu for bot app service matches your Tenant ID. Ref: [https://docs.microsoft.com/en-us/azure/app-service/configure-common](https://docs.microsoft.com/en-us/azure/app-service/configure-common)
+- Check whether tenant ID mentioned in the application settings section of the configuration menu for bot app service matches your Tenant ID. Ref [link](https://docs.microsoft.com/en-us/azure/app-service/configure-common)
 
 ![Checking application settings in app service](https://docs.microsoft.com/en-us/azure/app-service/media/configure-common/open-ui.png)
 
@@ -51,7 +51,7 @@ Please go to Application Insights and check for errors.
 -   Select Time Range & fire the query from different tables like exceptions, customEvent etc. like below:
 
 
-![Application Insights page](/wiki/images/AppInsights.PNG)
+[[/Images/AppInsights.PNG|Application Insights page]]
 
 **Didn't find your problem here?**
 
