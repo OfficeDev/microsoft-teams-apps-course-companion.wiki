@@ -1,5 +1,5 @@
 
-Arch Diagram - <<ToDo>>
+[[/Images/CourseCompanionSolutionArchitecutre.png|Solution architecture]]
 
 **Course companion App** 
 
