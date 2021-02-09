@@ -1,3 +1,9 @@
+Using the Course Companion app, educators can easily create, organize and share learning content to create an interactive and collaborative learning experience for students. This is composed of two apps:
+
+1. **Course Companion**: Course Companion lets educators organize learning resources and modules in a central place that offers a visual search-and-browse experience for students. The app makes it easy to save, share, and collaborate around learning content.
+
+2. **Course Companion - Configuration**: Use this app to configure Course Companion, which enables educators to organize learning content in a search-and-browse experience. Here, configure values for Grade, Subject, and Tag, which enable students to easily filter and find relevant learning modules and resources. People who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to this app.
+
 We recommend you to read the steps outlined below to ensure proper functioning of the app. The topics covered are: 
 
 - App setup for use by configuring the metadata 
@@ -6,40 +12,37 @@ We recommend you to read the steps outlined below to ensure proper functioning o
 - Discover new resources/learning modules in the personal app
 - Pin a tab in a channel by selecting a learning module
 - Share a resource or a learning module using messaging extension
- 
+  
 
-## Admins 
 
 ### App setup for use
 
 1.	Once the app is available for use in your tenant, add the app so that it can be used to access the metadata configuration settings.
 2.	Click on ‘Apps’ shown on the left-hand rail menu.
 3.	Click on the option which starts with ‘Built for Contoso’. In your case, you will have your organization name instead of Contoso.
-4.	Select 'Course Companion -  Moderator' from the list and click on ‘Add’.
+4.	Select 'Course Companion - Configuration' from the list and click on ‘Add’.
 
-[Screenshot to show how to add the app] 
 
 We recommend to pin the app to the app bar in Teams to make it easy for users to discover the app. To do this, create an app setup policy and assign it to users. For more details on this, refer [Manage app setup policies in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).
 
 ### Configure the app
 
 
-1. Open the Admin section of the app by searching for the app icon below the compose message box. If you are not familiar with the app icon, you will be able to check the app name by moving your cursor on top of each icons which exist in the icon tray. 
-3. On click of the app icon, the messaging extension will open. If it’s the first time you are using the app; you will not be able to see any entries in the messaging extension. 
-4. Click on the ‘+’ icon at the top-right corner of the messaging extension. You will be able to see a single entry in the pop out menu and on click, a task module will open.
-5. If you are not a part of the security group for moderators specified during installation, you will not be able to access the metadata settings and will see a error message. 
-6. The task module has 3 sections: 
+1. Open Course Companion - Configuration by searching for the app icon below the compose message box. If you are not familiar with the app icon, you will be able to check the app name by moving your cursor on top of each icons which exist in the icon tray. 
+2. On click of the app icon, a task module will open.
+3. If you are not a part of the security group with configuration access specified during installation, you will not be able to access the metadata settings and will see a error message. Use the security group to provide access to people who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to this app.
+4. The task module has 3 sections: 
 
     - Grade: This is the class or year in in a school, college, or university. Ex: Grade 8 etc.  
     - Subject: A branch of knowledge studied or taught in a school, college, or university. 
     - Tags: Words or snippets used to categorize the resources/learning modules. These tags are also helpful to lookup resources and learning modules pertaining to the search keyword 
 
-7. Configuring these metadata settings is important for the proper functioning of the app as educators would be able to select only the pre-configured values from the list for grade, subject and tags during creation of resources or learning modules.
+5. Configuring these metadata settings is important for the proper functioning of the app as educators would be able to select only the pre-configured values from the list for grade, subject and tags during creation of resources or learning modules.
    
-[[/Images/Moderator_1.png|Moderator app messaging extension]]
+[[/Images/Moderator_1.png|Configurator app messaging extension]]
 
 
-[[/Images/Moderator_2.png|Moderator app ]]
+[[/Images/Moderator_2.png|Configurator app ]]
 
 **Grade**
 
