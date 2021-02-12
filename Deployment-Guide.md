@@ -74,9 +74,11 @@ At this point you have 3 unique values:
 
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
-## Step 2: Create a security group
+## Step 2: Create security groups
 
 Please follow the below steps to create a security group on Azure :
+
+Course companion provides authorization for different personas based on security groups provided during deployment. There are majorly 3 security groups that can be added for admin, educator and configurator roles. 
 
 1. Go to the navigation panel and select Azure Active Directory
 
@@ -88,9 +90,9 @@ Please follow the below steps to create a security group on Azure :
 
 4. Add group type as "Security group".
 
-5. Add the group name as "Course companion".
+5. Add the group name as "Course companion - Admin".
 
-6. Add group description as "Group to give admin access for app to users".
+6. Add group description as "Group to give admin access in app to modify resource and learning modules".
 
 [[/Images/SecurityGroup-2.PNG|Security group admin access]]
 
@@ -101,6 +103,8 @@ Please follow the below steps to create a security group on Azure :
 9. Go to the group that is created and copy the object Id for quick access at a later stage.
 
 [[/Images/SecurityGroup-3.png|Security group copy object id]]
+
+Repeat the same step for 2 other personas and added members as required. 
 
 ## Step 3: Setup .bacpac in storage
 
