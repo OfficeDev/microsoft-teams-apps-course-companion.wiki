@@ -12,8 +12,8 @@ Using the Course Companion app, educators can easily create, organize and share 
 
 ## User personas
 
-### Admins
- - Set up the app for use.
+### Configurators
+ - People who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to Course Companion-Configurator app and they will set up the app for use.
  - Configure settings like grades, subjects and tags which will be used by Educators to create learning resources. 
  - Manage all the resources and learning modules created by educators.
  
@@ -30,7 +30,7 @@ Using the Course Companion app, educators can easily create, organize and share 
 - Share resources or learning modules using a messaging extension. 
 
 Simplified workflow of the app:
-- Admins of the app will configure the grades, subjects, and tags which can be used by educators to create learning resources.
+- App configurators will configure the grades, subjects, and tags which can be used by educators to create learning resources.
 - Educators create learning resources by uploading files, adding external web links, etc. for reference. 
 - Educators can then organize related resources in a learning module.
 - Students will discover the available resources and learning modules in the personal app and bookmark them for their self-paced learning. 

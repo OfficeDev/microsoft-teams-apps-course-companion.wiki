@@ -2,7 +2,7 @@ Using the Course Companion app, educators can easily create, organize and share 
 
 1. **Course Companion**: Course Companion lets educators organize learning resources and modules in a central place that offers a visual search-and-browse experience for students. The app makes it easy to save, share, and collaborate around learning content.
 
-2. **Course Companion - Configuration**: Use this app to configure Course Companion, which enables educators to organize learning content in a search-and-browse experience. Here, configure values for Grade, Subject, and Tag, which enable students to easily filter and find relevant learning modules and resources. People who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to this app.
+2. **Course Companion - Configurator**: Use this app to configure Course Companion, which enables educators to organize learning content in a search-and-browse experience. Here, configure values for Grade, Subject, and Tag, which enable students to easily filter and find relevant learning modules and resources. People who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to this app.
 
 We recommend you to read the steps outlined below to ensure proper functioning of the app. The topics covered are: 
 
@@ -20,15 +20,15 @@ We recommend you to read the steps outlined below to ensure proper functioning o
 1.	Once the app is available for use in your tenant, add the app so that it can be used to access the metadata configuration settings.
 2.	Click on ‘Apps’ shown on the left-hand rail menu.
 3.	Click on the option which starts with ‘Built for Contoso’. In your case, you will have your organization name instead of Contoso.
-4.	Select 'Course Companion - Configuration' from the list and click on ‘Add’.
+4.	Select 'Course Companion - Configurator' from the list and click on ‘Add’.
 
 
 We recommend to pin the app to the app bar in Teams to make it easy for users to discover the app. To do this, create an app setup policy and assign it to users. For more details on this, refer [Manage app setup policies in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).
 
-### Configure the app
+### Configure the metadata
 
 
-1. Open Course Companion - Configuration by searching for the app icon below the compose message box. If you are not familiar with the app icon, you will be able to check the app name by moving your cursor on top of each icons which exist in the icon tray. 
+1. Open Course Companion - Configurator by searching for the app icon below the compose message box. If you are not familiar with the app icon, you will be able to check the app name by moving your cursor on top of each icons which exist in the icon tray. 
 2. On click of the app icon, a task module will open.
 3. If you are not a part of the security group with configuration access specified during installation, you will not be able to access the metadata settings and will see a error message. Use the security group to provide access to people who need to maintain configurations like tags, grades, subjects, etc. at an organizational level should be given access to this app.
 4. The task module has 3 sections: 
