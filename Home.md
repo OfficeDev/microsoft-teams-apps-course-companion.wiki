@@ -44,7 +44,7 @@ Here are some of the workflows in action:
 [[/Images/DiscoverTab.png|Discover tab]]
 
 2. **Learning Modules**: Students will be able to view related resources in learning modules which are structured to provide a clear path of learning of relevant topics.
-[[/Images/LearningModule_Details.png|Learning module details]
+[[/Images/LearningModuleDetails.png|Learning module details]]
 
 3. **Channel Tab**: Educators will be able to configure a channel tab by selecting a learning module for focused learning on relevant topics.
 [[/Images/ChannelTab.png|Channel tab]]
