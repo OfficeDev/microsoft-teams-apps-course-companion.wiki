@@ -36,7 +36,7 @@ To begin, you will need:
 
 - Select the Supported account type as Accounts in any organizational directory.
 
-![Registration page](/wiki/images/RegistrationPage.png)
+![Registration page](images/RegistrationPage.PNG)
 
 - Click Register.
 
@@ -46,7 +46,7 @@ To begin, you will need:
 
 - Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
 
-![Overview page](/wiki/images/OverviewPage.png)
+![Overview page](images/OverviewPage.png)
 
 5.  In the navigation pane, click Certificates & secrets to create a secret for your application.
 
