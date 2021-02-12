@@ -36,7 +36,7 @@ To begin, you will need:
 
 - Select the Supported account type as Accounts in any organizational directory.
 
-![Registration page](images/RegistrationPage.PNG)
+![Registration page](images/RegistrationPage.png)
 
 - Click Register.
 
