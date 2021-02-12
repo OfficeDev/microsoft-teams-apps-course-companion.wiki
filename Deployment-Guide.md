@@ -36,7 +36,7 @@ To begin, you will need:
 
 - Select the Supported account type as Accounts in any organizational directory.
 
-[[/Images/RegistrationPage.png|Azure registraton page]]
+[[/Images/RegistrationPage.png|Azure registration page]]
 
 - Click Register.
 
@@ -58,7 +58,7 @@ To begin, you will need:
 
 - Click Add.
 
-[[/Images/ClientSecret.png|Azure registration secret page]]
+[[/Images/clientsecret.png|Azure registration secret page]]
 
 - Before leaving this page, copy the secret for easy access. You will use this value later as the Client secret when you register your Microsoft Azure Active Directory application with your bot.
 
@@ -82,7 +82,7 @@ Please follow the below steps to create a security group on Azure :
 
 2. Under the left menu, select "Groups".
 
-[[/Images/SecurityGroup-1.png|Security group creation page]]
+[[/Images/SecurityGroup-1.PNG|Security group creation page]]
 
 3. Click on "Add New Group".
 
@@ -92,7 +92,7 @@ Please follow the below steps to create a security group on Azure :
 
 6. Add group description as "Group to give admin access for app to users".
 
-[[/Images/SecurityGroup-2.png|Security group admin access]]
+[[/Images/SecurityGroup-2.PNG|Security group admin access]]
 
 7. Add `Members` to the security group. All the members of this security group will have Admin access for the app.
 
@@ -184,7 +184,7 @@ Please follow the below steps for storage creation:
 -   botId - This is the Microsoft Application ID for the Course Companion bot.
 -   appDomain - This is the base domain for the Course Companion Bot.
 
-[[/Images/Output.png|ARM deployment output page]]
+[[/Images/output.png|ARM deployment output page]]
 
 ## Step 5: Set up authentication
 
@@ -199,10 +199,10 @@ Please follow the below steps for storage creation:
 5.  Select 'Accounts in any organizational directory (Any Azure AD directory - Multitenant)' under Supported account types and click "+Add a platform".
 
 6.  On the flyout menu, Select "Web"
-[[/Images/Authenticationweb.png|Azure registration authentication page]]
+[[/Images/Authenticationweb.PNG|Azure registration authentication page]]
 
 7.  Set redirect URL: https://{Appname}.azurefd.net/signin-simple-end
-[[/Images/Authentication.png|Azure registration sign in page]]
+[[/Images/Authentication.PNG|Azure registration sign in page]]
 
 8. On the same flyout menu select Access tokens and ID tokens in the implicit grant.
 
@@ -212,7 +212,7 @@ Please follow the below steps for storage creation:
 
 11. Select the  **Set**  link to generate the Application ID URI in the form of  `api://{BotID}`. Insert your fully qualified domain name (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of:  `api://fully-qualified-domain-name.com/{BotID}`
 	e.g.:  `api://subdomain.example.com:6789/c6c1f32b-5e55-4997-881a-753cc1d563b7`
-![Authentication](/wiki/images/ExposeanaApi.png)
+[[/Images/ExposeanaApi.png|Expose an API]]
 
 12. Select the  **Add a scope**  button. In the panel that opens, enter  `access_as_user`  as the  **Scope name**.
 
