@@ -18,9 +18,9 @@ To begin, you will need:
 
 	- Bing search service
 
-2. A copy of the CourseCompanion app GitHub repo (Git URL)[https://github.com/OfficeDev/microsoft-teams-apps-course-companion]
+2. A copy of the Course Companion app [GitHub repo](https://github.com/OfficeDev/microsoft-teams-apps-course-companion/archive/main.zip)
 
-3. PowerShell with Az-Cmdlets installed (Click [here](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps-msi?view=azps-5.2.0 "here") for reference)
+3. PowerShell with Az-Cmdlets installed (Click [here](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps-msi?view=azps-5.5.0)
 
 ## Step 1: Register Azure AD applications
 
@@ -36,7 +36,7 @@ To begin, you will need:
 
 - Select the Supported account type as Accounts in any organizational directory.
 
-![Registration page](images/RegistrationPage.png)
+[[/Images/RegistrationPage.png|Azure registraton page]]
 
 - Click Register.
 
@@ -46,7 +46,7 @@ To begin, you will need:
 
 - Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
 
-![Overview page](images/OverviewPage.png)
+[[/Images/OverviewPage.png|Azure registration overview page]]
 
 5.  In the navigation pane, click Certificates & secrets to create a secret for your application.
 
@@ -58,7 +58,7 @@ To begin, you will need:
 
 - Click Add.
 
-![Registration page](/wiki/images/Clientsecret.png)
+[[/Images/ClientSecret.png|Azure registration secret page]]
 
 - Before leaving this page, copy the secret for easy access. You will use this value later as the Client secret when you register your Microsoft Azure Active Directory application with your bot.
 
@@ -82,7 +82,7 @@ Please follow the below steps to create a security group on Azure :
 
 2. Under the left menu, select "Groups".
 
-![Security group](/wiki/images/SecurityGroup-1.png)
+[[/Images/SecurityGroup-1.png|Security group creation page]]
 
 3. Click on "Add New Group".
 
@@ -92,17 +92,17 @@ Please follow the below steps to create a security group on Azure :
 
 6. Add group description as "Group to give admin access for app to users".
 
-![Security group](/wiki/images/SecurityGroup-2.png)
+[[/Images/SecurityGroup-2.png|Security group admin access]]
 
 7. Add `Members` to the security group. All the members of this security group will have Admin access for the app.
 
 8. Click Create.
 
-9. Go to the group that is created and Copy the object Id for quick access at a later stage.
+9. Go to the group that is created and copy the object Id for quick access at a later stage.
 
-![Security group](/wiki/images/SecurityGroup-3.png)
+[[/Images/SecurityGroup-3.png|Security group copy object id]]
 
-## Step 3: Setup bacpac in storage
+## Step 3: Setup .bacpac in storage
 
 Before moving further, please make sure that as a part of pre-requisite you must be having the CourseCompanion zip package code and have installed the required PowerShell packages. 
 
@@ -112,7 +112,7 @@ Please follow the below steps for storage creation:
 
 2. In your local machine, open PowerShell in administrator mode and navigate to /Deployment/preparebacpac.ps1.
 
-![PowerShellCommand-1](/wiki/images/PowerShell-1.png)
+[[/Images/PowerShell-1.png|Powershell image]]
 
 3. Execute the script.
 
@@ -141,7 +141,6 @@ Please follow the below steps for storage creation:
 
 4.  Select a subscription and resource group.
 	- We recommend creating a new resource group.
-
 	- The resource group location MUST be in a data center that supports:
     	- Application Insights
 
@@ -176,7 +175,7 @@ Please follow the below steps for storage creation:
 8. Click on "Review+Create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on create to start the deployment.
 
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
-![ Deploy to your Azure](/wiki/images/Validationpassed.png)
+[[/Images/Validationpassed.png|Deployment validation screen]]
 
 10. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 
@@ -185,7 +184,7 @@ Please follow the below steps for storage creation:
 -   botId - This is the Microsoft Application ID for the Course Companion bot.
 -   appDomain - This is the base domain for the Course Companion Bot.
 
-![ Deploy to your Azure](/wiki/images/Output.png)
+[[/Images/Output.png|ARM deployment output page]]
 
 ## Step 5: Set up authentication
 
@@ -200,10 +199,10 @@ Please follow the below steps for storage creation:
 5.  Select 'Accounts in any organizational directory (Any Azure AD directory - Multitenant)' under Supported account types and click "+Add a platform".
 
 6.  On the flyout menu, Select "Web"
-![Authentication](/wiki/images/Authenticationweb.png)
+[[/Images/Authenticationweb.png|Azure registration authentication page]]
 
 7.  Set redirect URL: https://{Appname}.azurefd.net/signin-simple-end
-![Authentication](/wiki/images/Authentication.png)
+[[/Images/Authentication.png|Azure registration sign in page]]
 
 8. On the same flyout menu select Access tokens and ID tokens in the implicit grant.
 
