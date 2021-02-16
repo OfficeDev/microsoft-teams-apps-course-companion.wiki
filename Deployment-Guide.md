@@ -214,7 +214,7 @@ Please follow the below steps for storage creation:
  
 10. Under the left menu, select **Expose an API** under **Manage**.
 
-11. Select the  **Set**  link to generate the Application ID URI in the form of  `api://{BotID}`. Insert your fully qualified domain name (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of:  `api://fully-qualified-domain-name.com/{BotID}`
+11. Select the  **Set**  link to generate the Application ID URI in the form of  `api://{BotID}`. Insert your fully qualified domain name (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of:  `api://{Appname}.azurefd.net/{BotID}`
 	e.g.:  `api://subdomain.example.com:6789/c6c1f32b-5e55-4997-881a-753cc1d563b7`
 [[/Images/ExposeanaApi.png|Expose an API]]
 
